@@ -1,15 +1,15 @@
-BJT Touch Sensor Circuit – KiCad PCB
+BJT-Based Touch Switch – KiCad PCB
 
 My second PCB design using KiCad.
 
-A simple touch-sensitive circuit built using a BJT (Bipolar Junction Transistor). The transistor acts as a switching element, responding to a small input current generated through touch to control the output.
+A simple touch-operated switching circuit built using a BJT. A small current through the transistor's base allows it to switch the LED output.
 
 Circuit Overview
 
-- BJT used as the switching element.
-- Touch contacts provide the input.
-- LED serves as the output indicator.
-- Resistor used for current limiting.
+- BJT (NPN) as the switching element.
+- Touch terminals as the input.
+- LED as the output indicator.
+- Resistor for current limiting.
 - Dedicated power input terminals.
 
 Tools Used
@@ -18,11 +18,10 @@ Tools Used
 
 What I Learned
 
-- Understanding BJT switching operation.
-- Exploring transistor base, collector and emitter connections.
-- Using a BJT for touch-based switching.
-- Component placement and PCB track routing.
-- Applying basic PCB design rules.
+- BJT as an electronic switch.
+- Base, collector and emitter connections.
+- PCB component placement and track routing.
+- Basic PCB design rules.
 
 Design Preview
 
@@ -32,11 +31,11 @@ Design Preview
 
 2. PCB Layout View
 
-"PCB Layout" (Images/pcb_layout.png)
+"PCB Layout" (Images/pcb-layout.png)
 
 3. 3D View
 
-"3D View" (Images/3dview.png)
+"3D View" (Images/3d-view.png)
 
 Project Status
 
